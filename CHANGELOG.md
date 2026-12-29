@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.7](https://github.com/sanity-io/signed-urls/compare/signed-urls-v2.0.6...signed-urls-v2.0.7) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @noble/ed25519 to ^3.3.0 ([#74](https://github.com/sanity-io/signed-urls/issues/74)) ([cd392e1](https://github.com/sanity-io/signed-urls/commit/cd392e1b63af1118ba8daaf6c2c8890ffd192a58))
+
 ## [2.0.6](https://github.com/sanity-io/signed-urls/compare/signed-urls-v2.0.5...signed-urls-v2.0.6) (2026-11-03)
 
 
