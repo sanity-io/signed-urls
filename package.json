@@ -31,7 +31,7 @@
     "test:run": "vitest run"
   },
   "browserslist": "extends @sanity/browserslist-config",
-  "packageManager": "pnpm@9.9.0",
+  "packageManager": "pnpm@10.34.11",
   "keywords": [
     "sanity.io"
   ],
